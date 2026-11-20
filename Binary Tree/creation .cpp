@@ -44,7 +44,6 @@ void preorder(Node *root){
 }
 
 //queue traversal
-
 void levelorder(Node *root){
     if(root == NULL){
         return;
