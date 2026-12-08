@@ -97,7 +97,6 @@ void insertion(Node *root , int value){
     }
 }
 
-//deletion code is pending
 
 //count nodes
 int countNodes(Node *root){
